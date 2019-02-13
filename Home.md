@@ -2,7 +2,7 @@ Welcome to the Xeus Pygame Extensions wiki!
 
 ## Contents:
 ### Tutorials
-In progress
+* In progress
 ### Documentation
 * [Release notes](https://github.com/Artq99/xeus-pygame-extensions/wiki/Release-notes)
 * In progress
