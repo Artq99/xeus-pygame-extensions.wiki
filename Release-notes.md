@@ -2,7 +2,7 @@ This page contains information about the released versions of the Xeus Pygame Ex
 ## Releases
 * `0.1` - 14.06.2018
 * `0.2` - 27.06.2018
-* `0.3` - 14.02.2018
+* `0.3` - 14.02.2019
 ## Change log
 Detailed information about releases.
 ### Version 0.3
